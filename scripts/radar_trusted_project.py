@@ -34,6 +34,8 @@ from radar.trusted_wakeup import load_caller_event, requested_identities
 from radar.writer_lanes import WriterLaneError, load_writer_lanes
 
 
+import utils.transport
+import utils.session
 CLAIM_LEASE_SECONDS = 15 * 60
 _SHA40 = re.compile(r"^[0-9a-f]{40}$")
 
